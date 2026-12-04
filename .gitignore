@@ -2,3 +2,4 @@ node_modules/
 dist/
 .env
 *.zip
+ESGI_cours_wtr.pdf

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sondages live — Participant</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script src="/config.js"></script>
+  <script src="/vendor/socket.io.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Sondages live — Participant</h1>
+    <div class="row">
+      <span id="status" class="status">Déconnecté</span>
+      <a href="/admin">Espace animateur</a>
+    </div>
+  </header>
+  <main>
+    <section id="login" class="card">
+      <h2>Connexion</h2>
+      <form id="login-form" class="row">
+        <input id="pseudo" placeholder="Votre pseudo" autocomplete="off" maxlength="24" />
+        <button type="submit">Se connecter</button>
+      </form>
+      <p id="login-error" class="error"></p>
+    </section>
+
+    <section id="app" class="hidden">
+      <div id="messages"></div>
+
+      <div class="card">
+        <h2>Bonjour <span id="me"></span> — choisissez une salle</h2>
+        <div id="rooms" class="row rooms"></div>
+        <p class="muted" id="current-room">Vous n'êtes dans aucune salle.</p>
+        <p id="room-error" class="error"></p>
+        <div class="row">
+          <button id="leave" class="secondary hidden">Quitter la salle</button>
+          <button id="logout" class="secondary">Se déconnecter</button>
+        </div>
+      </div>
+
+      <div id="room-panel" class="hidden">
+        <div class="card">
+          <h2>Présents dans la salle (<span id="member-count">0</span>)</h2>
+          <ul id="members" class="members"></ul>
+        </div>
+        <div class="card">
+          <h2>Sondage</h2>
+          <div id="poll"><p class="muted">Aucun sondage pour le moment.</p></div>
+          <p id="vote-feedback"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="/common.js"></script>
+  <script src="/participant.js"></script>
+</body>
+</html>

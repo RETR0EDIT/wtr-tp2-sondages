@@ -1,0 +1,54 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f4f5f7;
+  color: #1d1f23;
+}
+header {
+  background: #1f2a44;
+  color: #fff;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header h1 { font-size: 1.15rem; margin: 0; }
+header a { color: #b9c7ff; }
+main { max-width: 960px; margin: 0 auto; padding: 16px; }
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+.card h2 { margin-top: 0; font-size: 1.05rem; }
+.hidden { display: none !important; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+input, select, button, textarea { font: inherit; padding: 8px 10px; border-radius: 6px; border: 1px solid #c8ccd4; }
+button { background: #3451d1; color: #fff; border: none; cursor: pointer; }
+button:hover { background: #2a41a8; }
+button:disabled { background: #9aa3bd; cursor: not-allowed; }
+button.secondary { background: #e3e6ee; color: #1d1f23; }
+button.danger { background: #c0392b; }
+.error { color: #b00020; font-weight: 600; }
+.success { color: #1e7e34; font-weight: 600; }
+.muted { color: #6b7280; font-size: 0.9rem; }
+.rooms button.active { background: #1e7e34; }
+ul.members { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+ul.members li { background: #eef1fb; padding: 4px 10px; border-radius: 999px; font-size: 0.9rem; }
+.choice { margin: 8px 0; }
+.choice-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.bar { height: 10px; background: #e3e6ee; border-radius: 5px; overflow: hidden; margin-top: 4px; }
+.bar > span { display: block; height: 100%; background: #3451d1; transition: width 0.3s; }
+.choice.mine .bar > span { background: #1e7e34; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.8rem; background: #e3e6ee; }
+.badge.open { background: #d4f5dd; color: #1e7e34; }
+.badge.closed { background: #fde2e1; color: #b00020; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.toast { background: #fff7d6; border-left: 4px solid #e0a800; padding: 10px; margin-bottom: 8px; border-radius: 6px; }
+label { display: block; margin: 8px 0 4px; font-weight: 600; }
+.status { font-size: 0.85rem; }
